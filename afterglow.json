@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "parts": 1,
+  "notes": [
+    "New versions come in by themselves now.",
+    "Fixed: a video could come out broken if Afterglow was closed while it was being made."
+  ],
+  "pack": {
+    "file": "afterglow-1.0.1.pack",
+    "size": 2324107,
+    "sha256": "ca68db45025933766477070b65885ac79abcc811c99b43378c94fb2e6910ccf1"
+  }
+}

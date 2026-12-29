@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "parts": 1,
   "notes": [
-    "Add the link of your Twitch, or wherever you stream, to every caption with one tick.",
-    "The whole screen layout no longer loses its left and right side on tall phones.",
-    "Clips can be taken out of the queue, changed and scheduled again.",
-    "My clips shows when Buffer last counted your views."
+    "Shorts that YouTube has no room for now wait here and go out by themselves when there is room again.",
+    "Clips start closer to the loud part.",
+    "A note explains the space at the sides of the whole screen layout.",
+    "You get a warning when two Shorts are less than 24 hours apart."
   ],
   "pack": {
-    "file": "afterglow-1.0.2.pack",
-    "size": 2327259,
-    "sha256": "968f050850cf272538dafd2d99cc070d4943a98a2c2afc5f264dbdb7226e2620"
+    "file": "afterglow-1.0.3.pack",
+    "size": 2328833,
+    "sha256": "7f03ec7fde6663a31d3bda6b607625aec083ca089cd8aaa212d963f3ecbd2437"
   }
 }
